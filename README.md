@@ -1,2 +1,2 @@
-# lanidiaz.github.io
+# lanidiaz.portfolio
 Data Science Portfolio
